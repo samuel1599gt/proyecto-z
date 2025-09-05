@@ -1,0 +1,10 @@
+# Entorno virtual
+envz/
+# Cachés de Python
+__pycache__/
+*.pyc
+# Archivos de configuración locales
+.env
+# Archivos temporales
+*.log
+*.tmp
